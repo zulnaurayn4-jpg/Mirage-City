@@ -1,0 +1,6 @@
+plugins{id 'com.android.application'}
+android{
+ namespace 'com.miragecity.game'
+ compileSdk 34
+ defaultConfig{applicationId 'com.miragecity.game';minSdk 24;targetSdk 34;versionCode 1;versionName '1.0'}
+}
